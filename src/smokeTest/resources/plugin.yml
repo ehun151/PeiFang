@@ -1,0 +1,12 @@
+name: Peifang
+version: 'smoke-test'
+main: cn.nosimc.peifang.PeifangSmokePlugin
+api-version: '1.21'
+commands:
+  peifang: {}
+  peifangadmin: {}
+permissions:
+  peifang.use:
+    default: true
+  peifang.admin:
+    default: op

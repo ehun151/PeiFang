@@ -1,0 +1,24 @@
+name: Peifang
+version: '${version}'
+main: cn.nosimc.peifang.PeifangPlugin
+api-version: '1.21'
+description: 可视化自定义工作台配方与中文配方图鉴
+commands:
+  peifang:
+    description: 打开自定义合成配方图鉴
+    usage: /peifang
+    permission: peifang.use
+    permission-message: '§c你没有查看配方的权限。'
+  peifangadmin:
+    description: 打开可视化配方管理器
+    aliases: [pfadmin]
+    usage: /peifangadmin [create [配方ID]]
+    permission: peifang.admin
+    permission-message: '§c你没有管理配方的权限。'
+permissions:
+  peifang.use:
+    description: 查看自定义配方图鉴
+    default: true
+  peifang.admin:
+    description: 创建、编辑和删除自定义配方
+    default: op
