@@ -92,3 +92,9 @@ gradlew.bat smokeJar
 - 配方注册到原版工作台，由服务端处理匹配与合成。
 - GUI 通过 `InventoryHolder` 识别，物品转移事件全部取消。
 - 打开/关闭界面的点击操作延后一 tick 执行，避免在事件处理中直接改界面。
+
+## 许可证
+
+本项目采用 [GNU Affero General Public License v3.0](./LICENSE)（AGPL-3.0）许可。
+
+Copyright (C) 2026 ehun151
